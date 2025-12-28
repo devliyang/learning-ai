@@ -26,7 +26,30 @@
 
 ---
 
+## 2025-12-28 LLM 本质认知
+
+### 条目 1: LLM 是静态概率模型
+- **结论一句话**：LLM 不是在"回忆事实"，而是在"预测下一个最可能的 token"。幻觉是其内在属性，不可消除只能缓解。
+- **适用场景**：理解 LLM 输出的本质、设计容错机制、选择是否用 LLM 解决问题
+- **边界/反例**：Temperature=0 时输出趋于确定性，但仍不保证"事实正确"
+- **下一步**：→ `ai-intuition/01-llm-as-probability-model.md`
+
+### 条目 2: RAG 改变的是输入，不是模型
+- **结论一句话**：RAG 通过把检索到的文本"塞进 prompt"来增强 context，LLM 本身不知道 RAG 的存在。
+- **适用场景**：设计 RAG pipeline、理解 RAG 的能力边界
+- **边界/反例**：检索不准或 context 过长时，RAG 效果会大打折扣（Lost in the Middle）
+- **下一步**：→ `knowledge-base/patterns/rag-core-mechanism.md`
+- **待查证据**：Lost in the Middle 论文
+
+### 条目 3: Temperature/Top-K/Top-P 控制确定性
+- **结论一句话**：LLM 的"不确定性"是可调参数。Temperature=0 或 Top-K=1 时，输出趋于确定性。
+- **适用场景**：需要稳定输出（如结构化数据提取）时调低；需要创意时调高
+- **边界/反例**：即使 Temperature=0，不同 LLM 实现可能因浮点精度有微小差异
+
+---
+
 ## TODO（待查/待补证据/待实验）
 
-- [ ]
+- [ ] 查找 "Lost in the Middle" 论文，验证 context 长度对 RAG 效果的影响
+- [ ] 查找 OpenAI/Anthropic 官方文档关于 Temperature 的说明
 
