@@ -40,6 +40,21 @@
 *   **System View (后勤层)**:
     *   `WORKFLOW.md`, `SESSION_STATE.md`: 维持系统运转的底层协议。
 
+## 💡 直觉修正 (Intuition Correction)
+> 记录于 2025-12-28，关于项目目标的二次对齐。
+
+**Critical Adjustment**:
+用户明确指出，之前的方向（AI Application Engineering）仍带有过重的“工程师思维”（Engineering Mindset），偏离了**“认知构建”（Cognitive Construction）**的核心目标。
+
+*   **Misconception**: 以为用户想学 API 调用、工程化部署、CI/CD。
+*   **True Goal**:
+    1.  **Theory**: 学习 AI 基础理论（如 Transformer 本质）。
+    2.  **Intuition**: 建立自己独有的 AI 认知体系（知行合一）。
+    3.  **Exploration**: 在此基础上探索 AI 落地的方向（Patterns）。
+
+**Action Taken**:
+执行了 Deep Clean，移除了 `.gitignore`, `.env`, `projects/` 等工程杂项，新建 `experiments/` 用于验证性探索。
+
 ## 🔬 实验与验证 (Experiments & Evals)
 **实验对象**: 本项目的 Git 仓库结构。
 
