@@ -26,25 +26,23 @@
 
 ---
 
-## 2025-12-28 LLM 本质认知
+## 2025-12-28 已收敛条目
 
-### ✅ 条目 1: LLM 是静态概率模型
-- **已收敛至**：`ai-intuition/01-llm-as-probability-model.md`
+以下条目已写入正式文档：
+- ✅ LLM 本质 → `ai-intuition/01-llm-as-probability-model.md`
+- ✅ Transformer → `ai-intuition/02-transformer-intuition.md`
+- ✅ Token → `knowledge-base/foundations/token-and-tokenization.md`
+- ✅ Embedding → `knowledge-base/foundations/embedding.md`
+- ✅ Self-Attention → `knowledge-base/foundations/self-attention.md`
+- ✅ Transformer 架构 → `knowledge-base/foundations/transformer-architecture.md`
+- ✅ NLP 演进史 → `knowledge-base/foundations/nlp-evolution-to-transformer.md`
 
-### 条目 2: RAG 改变的是输入，不是模型
+## 待收敛条目
+
+### 条目: RAG 改变的是输入，不是模型
 - **结论一句话**：RAG 通过把检索到的文本"塞进 prompt"来增强 context，LLM 本身不知道 RAG 的存在。
 - **待收敛至**：→ `knowledge-base/patterns/rag-core-mechanism.md`
 - **状态**：待写完整文档
-
-### ✅ 条目 3: Temperature/Top-K/Top-P 控制确定性
-- **已收敛至**：`ai-intuition/01-llm-as-probability-model.md`（采样参数章节）
-
-### ✅ 条目 4-6: Transformer 相关
-- **已收敛至**：`ai-intuition/02-transformer-intuition.md`
-
-### ✅ 条目 7: Token 与 Tokenization
-- **已收敛至**：`knowledge-base/foundations/token-and-tokenization.md`
-- **包含内容**：Token 定义、BPE 算法、词表大小权衡、学习过程记录
 
 ---
 
