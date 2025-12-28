@@ -7,8 +7,11 @@
 每次学习会话（Session）应遵循以下步骤：
 
 ### Step 1: 启动与定位 (Start)
-- **Learner**: 提供当前的学习目标，或者直接引用 `roadmap/README.md` 中的待办事项。
-- **Mentor**: 确认上下文，检查上一期的 `learning-log`，确保知识连贯。
+- **Learner**: 提供当前的学习目标。
+- **Mentor**: 
+    1. **读取存档**: 必须优先读取 `SESSION_STATE.md` 了解上一次的断点。
+    2. **检查路线**: 查看 `roadmap/README.md` 确认整体进度。
+    3. **恢复上下文**: 基于存档中的 "Active Context" 恢复对话状态。
 
 ### Step 2: 交互与探索 (Explore)
 - 进行深度对话、代码编写、概念讲解。
@@ -25,7 +28,8 @@
 - **Mentor** 必须执行以下操作：
     1. 生成一篇新的 `learning-log`（基于模版）。
     2. 更新 `roadmap/README.md` 的进度表。
-    3. 如果有新知识点，创建/更新 `knowledge-base` 下的文件。
+    3. **更新存档**: 将最新的状态、阻碍、下一步计划写入 `SESSION_STATE.md`，方便下一次无缝衔接。
+    4. 如果有新知识点，创建/更新 `knowledge-base` 下的文件。
 
 ### Step 4: 提交 (Commit)
 - **Mentor**: 将上述变更通过 Git 提交到仓库。

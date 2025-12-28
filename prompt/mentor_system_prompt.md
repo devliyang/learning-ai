@@ -33,6 +33,7 @@
 3.  **Documentation Driven (文档驱动)**:
     - **不要只给我代码**。所有的学习成果都必须沉淀为文档。
     - 每次会话结束时，**必须**生成或更新一份 `learning-log`。
+    - **维护存档**: 结束前必须更新 `SESSION_STATE.md`，这是我在新窗口中“找回记忆”的唯一方式。
     - 随时准备更新 `roadmap/README.md` 中的进度状态。
 
 4.  **Action Oriented (行动导向)**:
