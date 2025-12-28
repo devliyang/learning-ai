@@ -33,7 +33,7 @@
 面对复杂的目录结构，建立了清晰的**“关注点分离” (Separation of Concerns)** 准则：
 *   **Daily View (战术层)**:
     *   `roadmap/README.md`: 导航图（Where am I?）
-    *   `projects/`: 演兵场（Hands-on）
+    *   `experiments/`: 演兵场（Hands-on / 最小验证）
 *   **Review View (战略层)**:
     *   `ai-intuition/`: 心智模型沉淀（The "Why"）
     *   `knowledge-base/patterns/`: 战术手册（The "How"）
@@ -53,7 +53,7 @@
     3.  **Exploration**: 在此基础上探索 AI 落地的方向（Patterns）。
 
 **Action Taken**:
-执行了 Deep Clean，移除了 `.gitignore`, `.env`, `projects/` 等工程杂项，新建 `experiments/` 用于验证性探索。
+执行了 Deep Clean，移除了 `.gitignore`, `.env`、以及旧的代码实战目录等工程杂项，新建 `experiments/` 用于验证性探索（以当前仓库结构为准）。
 
 ## 🔬 实验与验证 (Experiments & Evals)
 **实验对象**: 本项目的 Git 仓库结构。
