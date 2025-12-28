@@ -42,6 +42,10 @@
 ### ✅ 条目 4-6: Transformer 相关
 - **已收敛至**：`ai-intuition/02-transformer-intuition.md`
 
+### ✅ 条目 7: Token 与 Tokenization
+- **已收敛至**：`knowledge-base/foundations/token-and-tokenization.md`
+- **包含内容**：Token 定义、BPE 算法、词表大小权衡、学习过程记录
+
 ---
 
 ## TODO（待查/待补证据/待实验）
