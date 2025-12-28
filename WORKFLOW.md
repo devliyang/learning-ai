@@ -59,7 +59,9 @@
 - 在会话结束前，**Learner** 指令：“请总结本次学习”。
 - **Mentor** 必须执行以下操作：
     1. 生成一篇新的 `learning-log`（基于模版）。
-    2. 更新 `roadmap/README.md` 的进度表。
+    2. **更新进度表**（每次必须）：
+       - 更新 `roadmap/README.md`：Phase 完成度百分比、各主题状态
+       - 更新 `knowledge-base/foundations/llm-concept-map.md`：各概念的 ✅/🔄/⏳ 状态
     3. **更新存档**: 将最新的状态、阻碍、下一步计划写入 `SESSION_STATE.md`，方便下一次无缝衔接。
     4. 如果有新知识点，创建/更新 `knowledge-base` 下的文件。
     5. **收敛 INBOX**：将 `learning-log/INBOX.md` 中的关键条目整理进当天日志/知识库/直觉库，并在 INBOX 中标记已收敛（或清空本次内容）。
