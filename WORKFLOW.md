@@ -56,6 +56,13 @@
     4. 如果有新知识点，创建/更新 `knowledge-base` 下的文件。
     5. **收敛 INBOX**：将 `learning-log/INBOX.md` 中的关键条目整理进当天日志/知识库/直觉库，并在 INBOX 中标记已收敛（或清空本次内容）。
 
+### Step 3.5: 周期复盘（Weekly Review）
+> 频率建议：每周一次（例如周日）。目标是“提炼、纠偏、补证据、安排复习”。
+
+- **Mentor**：基于本周的 `learning-log/` 生成一份周复盘（使用 `learning-log/WEEKLY_REVIEW_TEMPLATE.md`）
+- **Mentor**：执行证据审计（把“未验证”条目列出来并安排补证据）
+- **Mentor**：生成 3–5 条间隔复习队列（只做自测，不重读全文）
+
 ### Step 4: 提交 (Commit)
 - **Mentor**: 将上述变更通过 Git 提交到仓库。
 - **Commit Message 规范**: `docs(log): [日期] 学习主题 summary`

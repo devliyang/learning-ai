@@ -20,6 +20,7 @@
 - **学习过程中**：重要概念进 `knowledge-base/`，关键直觉进 `ai-intuition/`，验证性动手进 `experiments/`。
 - **随时记录**：对话中一旦出现值得记录的结论/坑/取舍，先追加到 `learning-log/INBOX.md`，会话结束再收敛进当天日志与知识库。
 - **结束会话**：按 `WORKFLOW.md` 完成总结归档（更新日志/路线/断点）。
+- **每周复盘**：用 `learning-log/WEEKLY_REVIEW_TEMPLATE.md` 做一次“提炼 + 证据审计 + 间隔复习队列”。
 
 ## 核心目标
 
