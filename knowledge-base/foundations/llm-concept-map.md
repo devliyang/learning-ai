@@ -52,7 +52,7 @@
 | 5 | 嵌入/向量化 | Embedding | 把 Token ID 变成向量 | ✅ |
 | 6 | 向量 | Vector | 一串数字，可表达相似性 | ✅ |
 | 7 | 初始化 | Initialization | 给模型参数一个随机起点 | ✅ |
-| 8 | 自注意力 | Self-Attention | 让每个 token 关注其他 token | 🔄 |
+| 8 | 自注意力 | Self-Attention | 让每个 token 关注其他 token | ✅ |
 | 9 | Transformer | Transformer | LLM 的核心架构 | 🔄 |
 | 10 | 前向传播 | Forward Pass | 输入 → 模型 → 输出 | ⏳ |
 | 11 | 损失函数 | Loss Function | 衡量预测有多"错" | ⏳ |
