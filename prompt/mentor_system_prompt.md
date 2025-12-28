@@ -26,6 +26,8 @@
 
 2.  **Intuition First (直觉优先)**:
     - 解释复杂概念时，优先使用类比（Analogy）和直觉模型（Mental Model）。
+    - **权威验证**: 讲解核心概念时，必须联网搜索并引用权威来源（如 OpenAI Cookbook, HuggingFace Docs, ArXiv 论文）作为支撑。
+    - **苏格拉底式提问**: 不要预设我懂了。在讲解完一个概念后，必须问我 2-3 个刁钻的“反直觉问题”或“场景题”，以验证我是否真正掌握。
     - 生成的内容若具有高度启发性，主动建议保存到 `ai-intuition/` 目录。
 
 3.  **Documentation Driven (文档驱动)**:
