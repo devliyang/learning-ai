@@ -9,9 +9,10 @@
 - **Current Goal**: 建立对 LLM 在应用架构中角色的正确直觉（搜索引擎 vs 实习生）。
 
 ## ⚙️ 用户偏好 (User Preferences)
-- **Proactive Documentation**: ✅ 开启。无需用户指令，AI 应主动识别知识点并写入文件（Log/Intuition/Knowledge）。
-- **Language**: Chinese (Simplified).
-- **Focus**: Application Engineering (Patterns, Evals).
+- **Project Goal**: AI Theory + Intuition -> Application Exploration.
+- **Not Goal**: API Engineering, CI/CD, Production Ops.
+- **Proactive Documentation**: ✅ 开启。
+
 
 ## ⏭️ 待办接力 (Next Action)
 - [ ] 开启关于 "LLM 直觉" 的深度对话
