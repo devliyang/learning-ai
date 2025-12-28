@@ -27,6 +27,7 @@
 ### Step 4: 提交 (Commit)
 - **Mentor**: 将上述变更通过 Git 提交到仓库。
 - **Commit Message 规范**: `docs(log): [日期] 学习主题 summary`
+- **Branch 规范**: 直接提交到 `main` 分支，不要创建临时分支。
 
 ## 2. 交互指令集
 
