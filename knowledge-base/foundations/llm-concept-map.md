@@ -49,9 +49,9 @@
 | 2 | Token | Token | 文本处理的最小单位 | ✅ |
 | 3 | 分词器 | Tokenizer | 把文本切成 token 的工具 | ✅ |
 | 4 | 词表 | Vocabulary | Token ↔ ID 的对应表 | ✅ |
-| 5 | 嵌入/向量化 | Embedding | 把 Token ID 变成向量 | 🔄 |
-| 6 | 向量 | Vector | 一串数字，可表达相似性 | 🔄 |
-| 7 | 初始化 | Initialization | 给模型参数一个随机起点 | ⏳ |
+| 5 | 嵌入/向量化 | Embedding | 把 Token ID 变成向量 | ✅ |
+| 6 | 向量 | Vector | 一串数字，可表达相似性 | ✅ |
+| 7 | 初始化 | Initialization | 给模型参数一个随机起点 | ✅ |
 | 8 | 自注意力 | Self-Attention | 让每个 token 关注其他 token | 🔄 |
 | 9 | Transformer | Transformer | LLM 的核心架构 | 🔄 |
 | 10 | 前向传播 | Forward Pass | 输入 → 模型 → 输出 | ⏳ |
