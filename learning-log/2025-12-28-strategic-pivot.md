@@ -20,6 +20,26 @@
     *   如何用 **Pattern** (如 RAG, ReAct) 规避模型的短板。
     *   如何用 **Eval** 量化模型的不确定性。
 
+## 🧠 元认知：学习方法论 (Meta-Learning Methodology)
+> 关于"如何学习 AI"的思考过程记录（显性化思维链路）
+
+### 1. 自动化记录 (Proactive Documentation)
+用户提出了一个关键的学习范式需求：**“过程即知识”**。
+*   **Problem**: 学习过程中的思考链路（Thinking Process）往往是隐形的、易失的。通常我们只记录结果（结论），而丢失了“为什么这么想”的推导过程。
+*   **Solution**: 升级 Workflow 为 **"Proactive Documentation"**。AI 需在对话过程中捕捉这些隐性链路，自动归档。
+*   **Why**: 这种“思维显性化”对于复盘和传授经验至关重要。
+
+### 2. 信息架构 (Information Architecture)
+面对复杂的目录结构，建立了清晰的**“关注点分离” (Separation of Concerns)** 准则：
+*   **Daily View (战术层)**:
+    *   `roadmap/README.md`: 导航图（Where am I?）
+    *   `projects/`: 演兵场（Hands-on）
+*   **Review View (战略层)**:
+    *   `ai-intuition/`: 心智模型沉淀（The "Why"）
+    *   `knowledge-base/patterns/`: 战术手册（The "How"）
+*   **System View (后勤层)**:
+    *   `WORKFLOW.md`, `SESSION_STATE.md`: 维持系统运转的底层协议。
+
 ## 🔬 实验与验证 (Experiments & Evals)
 **实验对象**: 本项目的 Git 仓库结构。
 
