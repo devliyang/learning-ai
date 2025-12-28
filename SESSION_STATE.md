@@ -4,13 +4,16 @@
 
 ## 📍 当前状态 (Current Status)
 - **Last Updated**: 2024-01-01
-- **Focus Topic**: [填写当前正在攻克的技术点，如 "OpenAI API Error Handling"]
-- **Blocking Issue**: [填写当前遇到的阻碍，如 "Rate Limit 报错未解决"]
+- **Roadmap Phase**: P0: AI 核心直觉 (Core Intuition)
+- **Focus Topic**: **模型能力边界与角色定义** (Model Capabilities & Role Definition)
+- **Current Goal**: 建立对 LLM 在应用架构中角色的正确直觉（搜索引擎 vs 实习生）。
 
 ## ⏭️ 待办接力 (Next Action)
-- [ ] [明确的下一步动作，如 "调试 retry_decorator.py"]
-- [ ] [需要查阅的文档，如 "Tenacity library docs"]
+- [ ] 开启关于 "LLM 直觉" 的深度对话
+- [ ] 记录第一个心智模型到 `ai-intuition/`
+- [ ] 寻找权威资料佐证该直觉
 
 ## 🧠 活跃上下文 (Active Context)
-> 记录需要 AI 记住的关键变量或背景，避免重复解释。
-- 这里放置临时的代码思路、未完成的讨论点。
+- 用户已明确方向：侧重 **AI Application Engineering**。
+- 重点关注：Patterns, Evals, Engineering。
+- 避免：纯粹的 API 调用教学或过深的数学推导。

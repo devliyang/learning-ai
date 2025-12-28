@@ -4,34 +4,30 @@
 
 # [日期] [学习主题]
 
-## 🎯 今日目标 (Goals)
-- [ ] 目标 1
-- [ ] 目标 2
+## 🎯 核心问题 (The Problem)
+> 今天尝试解决的应用层问题是什么？（例如：如何降低 RAG 的幻觉？如何让 Agent 稳定调用工具？）
 
-## 🧠 核心概念 (Key Concepts)
-> 用自己的话总结学到的新概念
+## 🧠 模式与策略 (Patterns & Strategies)
+> 学习了哪些架构模式或工程策略？
+> *   **模式**: [e.g., ReAct Pattern]
+> *   **原理**: ...
 
-*   **概念 A**: ...
-*   **概念 B**: ...
+## 💡 直觉构建 (Intuition Builder)
+> 这里的关键直觉是什么？尝试用非技术语言解释。
+> *   _Before_: 我以为...
+> *   _After_: 现在我理解...
 
-## 💡 顿悟时刻 (Aha! Moments)
-> 记录那些"突然懂了"的瞬间，或者对 AI 的新直觉
-
-- 
-
-## 💻 代码实践 (Code & Lab)
-> 关键代码片段、项目链接或遇到的 Bug
+## 🔬 实验与验证 (Experiments & Evals)
+> 构建了什么 Demo？测试结果如何？
 
 ```python
-# 关键代码片段
+# 核心逻辑 / Prompt 片段
 ```
 
-- **遇到的坑**:
-- **解决方案**:
+- **假设 (Hypothesis)**: 
+- **结果 (Result)**: 
+- **权威信源 (References)**: [Link](url)
 
-## 📚 资源链接 (Resources)
-- [文章标题](url)
-
-## 🔜 下一步 (Next Steps)
-- [ ] 复习...
-- [ ] 预习...
+## 🧱 待办与复习 (Next Steps)
+- [ ] 存入知识库 (`knowledge-base/patterns/...`)
+- [ ] 更新设计直觉 (`ai-intuition/...`)
