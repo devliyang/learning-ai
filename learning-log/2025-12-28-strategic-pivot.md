@@ -1,0 +1,38 @@
+# 2025-12-28 方向校准：从调包侠到 AI 应用架构师
+
+## 🎯 核心问题 (The Problem)
+初期的学习路线过于偏向“工具使用”（API 调用）或“底层微调”，偏离了我的真实目标。
+**关键问题**：如何重新定义学习方向，使其聚焦于 **AI Native 应用架构 (Application Architecture)**，掌握利用 AI 解决实际问题的 Pattern 和 Intuition？
+
+## 🧠 模式与策略 (Patterns & Strategies)
+确立了 **"AI Application Engineering"** 的核心学习框架：
+
+1.  **Architecture over API**: 不纠结于 API 语法，关注系统设计（RAG Pipeline, Agentic Workflows）。
+2.  **Intuition over Math**: 不深究数学推导，建立对模型能力边界的直觉（Mental Models）。
+3.  **Engineering over Scripts**: 强调工程化（Evals, Tracing, UX），而非简单的脚本编写。
+4.  **Protocol Driven**: 建立了严格的 `WORKFLOW.md` 和 `SESSION_STATE.md` 机制，解决上下文丢失和学习碎片化问题。
+
+## 💡 直觉构建 (Intuition Builder)
+> 关于“学习方向”本身的直觉转变
+
+*   _Before_: 以为学 AI 就是学 Python 库、调 API、或者训练模型。
+*   _After_: 理解到 AI 应用开发更像是一个 **"系统集成与概率管理"** 的工程。核心在于：
+    *   如何用 **Pattern** (如 RAG, ReAct) 规避模型的短板。
+    *   如何用 **Eval** 量化模型的不确定性。
+
+## 🔬 实验与验证 (Experiments & Evals)
+**实验对象**: 本项目的 Git 仓库结构。
+
+**重构动作**:
+1.  **Roadmap 重写**: 从 API/LangChain 教程风格，转变为 P0(Intuition) -> P1(RAG) -> P2(Agents) -> P3(Evals) 的架构师进阶路线。
+2.  **知识库细分**: 增加 `patterns`, `engineering`, `evals` 目录。
+3.  **安全增强**: 配置 `.gitignore` 防止 Key 泄露。
+4.  **上下文机制**: 引入 `SESSION_STATE.md` 作为 AI 的“外部存储”，解决多轮对话健忘问题。
+
+**验证结果**: 
+- `git status` 显示结构已对齐。
+- `WORKFLOW.md` 已包含“权威信源验证”和“苏格拉底式提问”规则。
+
+## 🧱 待办与复习 (Next Steps)
+- [ ] **正式开启 P0**: 探讨 LLM 的核心直觉（搜索引擎 vs 实习生）。
+- [ ] **完善直觉库**: 将关于 LLM 本质的讨论沉淀到 `ai-intuition/`。
