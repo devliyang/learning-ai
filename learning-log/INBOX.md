@@ -57,3 +57,13 @@
 - [ ] 补证据：Prompt/Instruction 的权威定义与最佳实践来源（写入 `knowledge-base/concepts/prompt.md` 的 References，标注 Checked 日期）
 - [ ] 补证据：Context/Context Window 的权威定义与限制来源（写入 `knowledge-base/concepts/context.md` 的 References，标注 Checked 日期）
 
+---
+
+## 新线索（待扩展为 Pattern/Intuition）
+
+### 条目：AI 使用载体（Chat vs IDE vs CLI）是一条“交互面”坐标系
+- **结论一句话**：Chat/IDE/CLI 不是 UI 选择题，而是三种不同的“上下文装配方式 + 工具可达性 + 反馈回路”，会直接影响 Prompt/Context/Tools/Agent 的设计。
+- **适用场景**：你开始关心“怎么用 AI 才算稳定可控”，而不是只关心某个名词定义时。
+- **边界/反例（可选）**：同一底层模型在不同载体上体验差异巨大，往往来自上下文来源与工具链不同，而不是模型本身突然变聪明。
+- **下一步（可选）**：沉淀为 `knowledge-base/patterns/interaction-surfaces.md`（待建），并在 Phase 2 概念地图里挂一条“Interaction Surface/UX”分支。
+
