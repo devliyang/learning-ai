@@ -9,7 +9,7 @@
 
 | Phase | 状态 | 完成度 |
 |-------|------|--------|
-| Phase 1: 理论与认知 | 🔄 进行中 | 60% |
+| Phase 1: 理论与认知 | 🔄 进行中 | 85% |
 | Phase 2: 落地范式探索 | ⏳ 待开始 | 0% |
 | Phase 3: 实验与原型 | ⏳ 待开始 | 0% |
 
@@ -29,18 +29,18 @@
 
 | 指标 | 要求 | 当前 | 状态 |
 |------|------|------|------|
-| knowledge-base/foundations/ 条目 | ≥3 篇 | 7 篇 | ✅ 超额完成 |
-| ai-intuition/ 心智模型 | ≥2 篇 | 3 篇 | ✅ 超额完成 |
-| experiments/ 最小实验 | ≥1 个 | 0 个 | ⏳ 待完成 |
+| knowledge-base/foundations/ 条目 | ≥3 篇 | 12 篇 | ✅ 超额完成 |
+| ai-intuition/ 心智模型 | ≥2 篇 | 4 篇 | ✅ 超额完成 |
+| experiments/ 最小实验 | ≥1 个 | 1 个 | ✅ |
 
 **学习主题**：
 
 | 主题 | 进度 | 说明 |
 |------|------|------|
-| Transformer 架构直觉 | 🔄 80% | Self-Attention ✅, Multi-Head ✅, FFN ✅, 残差连接 ✅, Layer Norm 存疑, 输出层存疑 |
-| 模型训练范式 | ⏳ 0% | Pre-training / Fine-tuning / RLHF 待学习 |
+| Transformer 架构直觉 | ✅ 100% | Self-Attention ✅, Multi-Head ✅, FFN ✅, 残差连接 ✅, LayerNorm ✅, 输出层 ✅ |
+| 模型训练范式 | 🔄 70% | Pre-training / SFT / RLHF 已入门（后续可补 DPO、数据配方） |
 | Scaling Laws | ⏳ 0% | 涌现 (Emergence) 待学习 |
-| 最小实验 | ⏳ 0% | 待设计 |
+| 最小实验 | ✅ 100% | LayerNorm/Softmax 数值稳定最小实验已完成 |
 
 ---
 

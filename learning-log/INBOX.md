@@ -50,4 +50,6 @@
 
 - [ ] 查找 "Lost in the Middle" 论文，验证 context 长度对 RAG 效果的影响
 - [ ] 查找 OpenAI/Anthropic 官方文档关于 Temperature 的说明
+- [ ] 补证据：Pre-LN vs Post-LN 的训练稳定性差异（找论文/权威实现说明，写入 `knowledge-base/foundations/layer-norm.md` 参考）
+- [ ] 补证据：Weight Tying 的常见动机与效果（找论文/权威实现说明，写入 `knowledge-base/foundations/output-layer-softmax-logits.md` 参考）
 

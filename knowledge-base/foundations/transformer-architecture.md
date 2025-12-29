@@ -68,7 +68,7 @@ Head 3: 关注位置临近
 ### 4. 残差连接 + Layer Normalization
 
 ```
-输出 = LayerNorm(输入 + 子层处理结果)
+（一种常见写法 / Post-LN）输出 = LayerNorm(输入 + 子层处理结果)
 ```
 
 **残差连接作用**：
@@ -77,6 +77,8 @@ Head 3: 关注位置临近
 
 **Layer Norm 作用**：
 - 稳定训练，防止数值爆炸
+
+> 补充：很多现代大模型更常用 **Pre-LN**（先 LN 再进子层，再做残差相加），两者目的相同但放置位置不同。详见：`knowledge-base/foundations/layer-norm.md`
 
 ---
 

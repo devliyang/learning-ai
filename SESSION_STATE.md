@@ -3,10 +3,10 @@
 > 💡 **AI 导师指令**: 每次开启新对话时，**必须**首先读取此文件，以恢复上下文。
 
 ## 📍 当前状态 (Current Status)
-- **Last Updated**: 2025-12-28
+- **Last Updated**: 2025-12-29
 - **Roadmap Phase**: Phase 1: 理论与认知 (Foundations & Intuition)
-- **Focus Topic**: **LLM 底层原理** (LLM Fundamentals)
-- **Current Goal**: 从零理解 LLM 和 Transformer 架构的工作原理
+- **Focus Topic**: **训练与对齐入门** (Training & Alignment)
+- **Current Goal**: 在理解 Transformer 的基础上，打通“训练过程 + 三阶段训练”的直觉闭环
 
 ## ⚙️ 用户偏好 (User Preferences)
 - **Project Goal**: AI Theory + Intuition -> Application Exploration.
@@ -19,15 +19,15 @@
   - 需要中英术语对照
 
 ## ⏭️ 待办接力 (Next Action)
-- [ ] 确认理解：Layer Norm、输出层（Softmax）、权重矩阵
-- [ ] 继续学习：训练过程（前向传播 → 损失函数 → 反向传播）
-- [ ] 继续学习：三阶段训练（Pre-training → SFT → RLHF）
-- [ ] 完成 LLM 角色定位文档 `ai-intuition/03-llm-as-intern.md`
+- [ ] 自测巩固：完成各条目末尾的 Socratic Check（LayerNorm / 输出层 / 训练过程 / 三阶段训练）
+- [ ] 继续学习：Scaling Laws（含“算力/数据/参数”的直觉与常见误解）
+- [ ] 继续学习：推理流程（Inference pipeline：logits→采样→生成循环；以及常见解码策略）
+- [ ] 收敛应用侧待办：完成 RAG 条目 `knowledge-base/patterns/rag-core-mechanism.md`
 
 ## 🧠 活跃上下文 (Active Context)
 - 用户正在从零学习 LLM 底层原理
-- 已完成概念：Token、Embedding、Self-Attention、Multi-Head、FFN、残差连接
-- 存疑概念：Layer Norm（需进一步理解其必要性）
+- 已完成概念：Token、Embedding、Self-Attention、Multi-Head、FFN、残差连接、LayerNorm、输出层/Softmax/Logits、权重矩阵/线性层
+- 已入门概念：训练过程（前向→损失→反向→更新）、三阶段训练（Pretrain→SFT→RLHF）
 - 已创建概念地图：`knowledge-base/foundations/llm-concept-map.md`
 - 已创建术语表：`knowledge-base/concepts/llm-glossary.md`
 
@@ -41,3 +41,4 @@
 - `knowledge-base/concepts/llm-glossary.md`
 - `ai-intuition/01-llm-as-probability-model.md`
 - `ai-intuition/02-transformer-intuition.md`
+- `ai-intuition/03-llm-as-intern.md`

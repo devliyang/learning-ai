@@ -34,8 +34,15 @@
 | **Decoder** | 解码器 | Transformer 的一部分，负责生成输出 |
 | **Feed-Forward Network (FFN)** | 前馈网络 | Transformer 中的全连接层 |
 | **Layer Normalization** | 层归一化 | 稳定训练的技术 |
+| **Residual Stream** | 残差主干 / 残差流 | Transformer 每层都在更新的那条“主向量通道” |
 | **Positional Encoding** | 位置编码 | 告诉模型每个 token 的位置 |
 | **Context Window** | 上下文窗口 | 模型一次能"看到"的最大 token 数 |
+| **Linear Layer** | 线性层 / 全连接层 | \(y=xW+b\)，最常见的可学习映射 |
+| **Logits** | Logits / 未归一化分数 | Softmax 之前对每个候选 token 的打分（不是概率） |
+| **Unembedding / Output Projection** | 反嵌入 / 输出投影层 | 把 hidden 映射回词表 logits 的线性层 |
+| **Weight Tying** | 权重共享/绑定 | 让输出层权重与输入 embedding 权重共享（常见技巧） |
+| **Pre-LN / Post-LN** | 前置/后置层归一化 | LayerNorm 放在子层之前还是残差相加之后的两种结构 |
+| **RMSNorm** | 均方根归一化 | 一种 LayerNorm 的变体（只按 RMS 做缩放） |
 
 ## 训练过程
 
@@ -45,6 +52,7 @@
 | **Forward Pass** | 前向传播 | 输入 → 模型 → 输出预测 |
 | **Loss Function** | 损失函数 | 衡量预测与正确答案的差距 |
 | **Cross-Entropy Loss** | 交叉熵损失 | LLM 常用的损失函数 |
+| **Teacher Forcing** | 教师强制 | 训练时用真实前缀预测下一个 token（而不是用模型自己生成的前缀） |
 | **Backpropagation** | 反向传播 | 计算每个参数对损失的影响 |
 | **Gradient** | 梯度 | 参数应该调整的方向和幅度 |
 | **Gradient Descent** | 梯度下降 | 按梯度方向调整参数的方法 |
@@ -61,8 +69,11 @@
 | **Fine-tuning** | 微调 | 用特定数据调整模型 |
 | **SFT (Supervised Fine-Tuning)** | 监督微调 | 用标注的对话数据微调 |
 | **RLHF** | 人类反馈强化学习 | 用人类偏好优化模型 |
+| **Preference Data** | 偏好数据 | 同一 prompt 多个回答，让人类选更喜欢哪个/排序 |
 | **Reward Model** | 奖励模型 | 预测人类对回答的评分 |
 | **PPO (Proximal Policy Optimization)** | 近端策略优化 | RLHF 常用的强化学习算法 |
+| **KL Penalty** | KL 约束/惩罚项 | 约束 RLHF 更新不要离原策略太远（防止学歪） |
+| **DPO (Direct Preference Optimization)** | 直接偏好优化 | 一种偏好优化替代路线（不显式跑 RL） |
 | **Alignment** | 对齐 | 让模型行为符合人类期望 |
 
 ## 推理与使用
