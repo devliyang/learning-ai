@@ -54,4 +54,5 @@
 - [ ] 补证据：Weight Tying 的常见动机与效果（找论文/权威实现说明，写入 `knowledge-base/foundations/output-layer-softmax-logits.md` 参考）
 - [ ] 核验术语发音（IPA, AmE）：LLM / Prompt / Context / RAG / Agent / Skill / Tool / Function Calling（用权威词典或官方发音来源，写入 `knowledge-base/concepts/llm-glossary.md` 并标注 Checked 日期）
 - [ ] 补证据：LLM 概念条目引用的论文链接与结论范围（写入 `knowledge-base/concepts/llm.md` 的 References，标注 Checked 日期）
+- [ ] 补证据：Prompt/Instruction 的权威定义与最佳实践来源（写入 `knowledge-base/concepts/prompt.md` 的 References，标注 Checked 日期）
 
