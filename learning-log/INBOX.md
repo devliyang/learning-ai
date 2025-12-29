@@ -58,6 +58,7 @@
 - [ ] 补证据：Context/Context Window 的权威定义与限制来源（写入 `knowledge-base/concepts/context.md` 的 References，标注 Checked 日期）
 - [ ] 补证据：RAG 的权威定义与最佳实践来源（写入 `knowledge-base/concepts/rag.md` 的 References，标注 Checked 日期）
 - [ ] 补证据：Tool/Function Calling 的权威定义与安全最佳实践来源（写入 `knowledge-base/concepts/tool-calling.md` 的 References，标注 Checked 日期）
+- [ ] 补证据：Skill/Agent 的常见定义与工程化实践来源（写入 `knowledge-base/concepts/skill.md`，标注 Checked 日期）
 
 ---
 
