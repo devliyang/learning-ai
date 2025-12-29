@@ -76,3 +76,5 @@
 - **适用场景**：当你感到某概念抽象、但你已经在问“这个概念被引入是为了解决什么旧问题、它在系统里处于哪一层”时。
 - **下一步**：补齐 `knowledge-base/concepts/agent.md` 与 `knowledge-base/concepts/mcp.md` 的最小定义与边界；并在应用概念地图中标注它们的位置（主线/旁线）。
 
+> ✅ 已部分收敛：已新增 `knowledge-base/concepts/agent.md`、`knowledge-base/concepts/mcp.md`，并建立对应 mastery 档案（后续补齐自测）。
+

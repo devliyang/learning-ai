@@ -57,9 +57,9 @@
 
 | 主题 | 概念地图 | Pattern 条目 | 最小实验 | Eval | 状态 |
 |------|----------|--------------|----------|------|------|
-| Prompt/Context | ✅ | ⏳ | ⏳ | ⏳ | 🔄 |
-| RAG | ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
-| Agents/Tools/Skills | ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
+| Prompt/Context | ✅ | 🔄 | ⏳ | ⏳ | 🔄 |
+| RAG | ✅ | 🔄 | ⏳ | ⏳ | 🔄 |
+| Agents/Tools/Skills | ✅ | 🔄 | ⏳ | ⏳ | 🔄 |
 | Guardrails/Evals/Observability | ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
 
 **学习主题**：
