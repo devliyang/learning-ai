@@ -67,13 +67,9 @@
 
 - **触发条件**：本次会话中出现了任何“新术语/新缩写/容易误用的概念”（尤其是应用层：RAG、Agent、Prompt、Context、Tool/Skills 等）。
 - **强制落盘位置**：优先更新 `knowledge-base/concepts/llm-glossary.md`（把它当作“关键概念文档/术语总表”）。
-- **每个术语必须包含的字段（最简但完整）**：
-  - **Acronym**（如有）：英文缩写
-  - **Full Name**：英文全称
-  - **IPA (AmE)**：真实美式音标（若当下无法联网核验，必须标注“未验证”，并写入 INBOX TODO 待补证据）
-  - **中文术语**：常用中文说法
-  - **中文解释**：一句话解释（对齐日常表达）
-  - **表格格式（强制）**：术语总表统一为 4 列：**英文术语 | IPA (AmE) | 中文翻译 | 一句话解释**
+- **记录格式（强制）**：
+  - `llm-glossary.md` 全文统一为 4 列表格：**英文术语 | IPA (AmE) | 中文翻译 | 一句话解释**
+  - **IPA (AmE)** 若当下无法联网核验，必须标注“未验证”，并写入 INBOX TODO 待补证据
 - **纪律**：
   - 任何发音/拼写/定义的事实断言，都遵循 Step 2.6（Evidence-First）：无法核验就必须标注“未验证”并留 TODO。
 
@@ -86,7 +82,7 @@
        - 更新 `knowledge-base/foundations/llm-concept-map.md`：各概念的 ✅/🔄/⏳ 状态
     3. **更新存档**: 将最新的状态、阻碍、下一步计划写入 `SESSION_STATE.md`，方便下一次无缝衔接。
     4. 如果有新知识点，创建/更新 `knowledge-base` 下的文件。
-    4.5. **术语对齐（每次必须）**：若本次引入新术语，必须更新 `knowledge-base/concepts/llm-glossary.md`（含 Acronym/Full/IPA/中文/What-Why-How）。
+    4.5. **术语对齐（每次必须）**：若本次引入新术语，必须更新 `knowledge-base/concepts/llm-glossary.md`（4 列：英文术语/IPA/中文/一句话解释）。
     5. **收敛 INBOX**：将 `learning-log/INBOX.md` 中的关键条目整理进当天日志/知识库/直觉库，并在 INBOX 中标记已收敛（或清空本次内容）。
     6. **学习反馈**（每次必须写入学习日志末尾）：
        - **做得好的地方**：指出 Learner 在本次学习中思考方式好的地方（如：用自己的类比、敢于追问、抓住本质等）
