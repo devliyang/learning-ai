@@ -53,8 +53,8 @@
 
 | 主题 | 状态 | 对应沉淀 |
 |------|------|----------|
-| RAG | ⏳ | `knowledge-base/patterns/rag-core-mechanism.md`（待写） |
-| Agents | ⏳ | `knowledge-base/patterns/agentic-workflow-basics.md`（待写） |
-| Prompt/Context | 🔄 | `knowledge-base/patterns/prompt-and-context-basics.md`（待写） |
+| RAG | 🔄 | `knowledge-base/patterns/rag-core-mechanism.md` |
+| Agents | 🔄 | `knowledge-base/patterns/agentic-workflow-basics.md` |
+| Prompt/Context | 🔄 | `knowledge-base/patterns/prompt-and-context-basics.md` |
 | Evals（最小评测） | ⏳ | `experiments/evals/`（待写） |
 

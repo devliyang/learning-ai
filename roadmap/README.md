@@ -48,9 +48,19 @@
 ### Phase 2: 落地范式探索 (Application Paradigms) 🔄（主线）
 
 **完成标准 (Definition of Done)**：
+- `knowledge-base/patterns/application-concept-map.md`：应用概念地图持续维护（状态✅/🔄/⏳）
 - 至少 3 篇 `knowledge-base/patterns/` 条目（每篇必须链接 1 个最小实验）
 - 至少 1 份 `experiments/evals/` 评测记录（把"变好"写成指标与对照）
 - 每个核心主张至少 1 个权威来源（官方/论文/标准文档），争议点 2 个来源交叉验证
+
+**进度仪表盘（Phase 2）**：
+
+| 主题 | 概念地图 | Pattern 条目 | 最小实验 | Eval | 状态 |
+|------|----------|--------------|----------|------|------|
+| Prompt/Context | ✅ | ⏳ | ⏳ | ⏳ | 🔄 |
+| RAG | ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
+| Agents/Tools/Skills | ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
+| Guardrails/Evals/Observability | ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
 
 **学习主题**：
 - [ ] **RAG 本质**: 它是外挂知识库，还是某种形式的 Long-term Memory？
