@@ -56,6 +56,7 @@
 - [ ] 补证据：LLM 概念条目引用的论文链接与结论范围（写入 `knowledge-base/concepts/llm.md` 的 References，标注 Checked 日期）
 - [ ] 补证据：Prompt/Instruction 的权威定义与最佳实践来源（写入 `knowledge-base/concepts/prompt.md` 的 References，标注 Checked 日期）
 - [ ] 补证据：Context/Context Window 的权威定义与限制来源（写入 `knowledge-base/concepts/context.md` 的 References，标注 Checked 日期）
+- [ ] 补证据：RAG 的权威定义与最佳实践来源（写入 `knowledge-base/concepts/rag.md` 的 References，标注 Checked 日期）
 
 ---
 
