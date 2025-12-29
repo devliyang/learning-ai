@@ -9,13 +9,14 @@
 
 | Phase | 状态 | 完成度 |
 |-------|------|--------|
-| Phase 1: 理论与认知 | 🔄 进行中 | 85% |
-| Phase 2: 落地范式探索 | ⏳ 待开始 | 0% |
+| Phase 1: 理论与认知 | ✅ 足够可用 | 85% |
+| Phase 2: 落地范式探索 | 🔄 进行中（主线） | 10% |
 | Phase 3: 实验与原型 | ⏳ 待开始 | 0% |
 
-**概念级详细进度**：→ `knowledge-base/foundations/llm-concept-map.md`
+**概念级详细进度（原理）**：→ `knowledge-base/foundations/llm-concept-map.md`  
+**概念级详细进度（应用主线）**：→ `knowledge-base/patterns/application-concept-map.md`
 
-**最近更新**：2025-12-28
+**最近更新**：2025-12-29
 
 ---
 
@@ -44,7 +45,7 @@
 
 ---
 
-### Phase 2: 落地范式探索 (Application Paradigms) ⏳
+### Phase 2: 落地范式探索 (Application Paradigms) 🔄（主线）
 
 **完成标准 (Definition of Done)**：
 - 至少 3 篇 `knowledge-base/patterns/` 条目（每篇必须链接 1 个最小实验）
@@ -55,6 +56,9 @@
 - [ ] **RAG 本质**: 它是外挂知识库，还是某种形式的 Long-term Memory？
 - [ ] **Agentic Workflow**: 它是自动化脚本，还是具备规划能力的实体？
 - [ ] **Interaction Design**: AI Native 的交互应该是什么样的？
+- [ ] **评测与护栏**: 如何把“好用”写成指标，并持续监控失败模式？
+
+> 主线策略：Phase 2 先跑通“概念地图 → pattern 条目 → 最小实验 → eval”，Phase 1 作为按需补课的工具箱。
 
 ---
 

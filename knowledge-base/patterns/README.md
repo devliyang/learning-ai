@@ -2,6 +2,10 @@
 
 这里放“可复用的落地套路”：当你遇到某类问题，可以直接拿来套用或做改造。
 
+## 概念地图（建议从这里开始）
+
+- `knowledge-base/patterns/application-concept-map.md`：Phase 2 主线概念地图（关键概念→Pattern→实验→评测）
+
 ## 每个 pattern 建议包含
 
 - **适用问题**：它解决什么类型的问题

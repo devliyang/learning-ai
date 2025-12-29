@@ -4,9 +4,9 @@
 
 ## 📍 当前状态 (Current Status)
 - **Last Updated**: 2025-12-29
-- **Roadmap Phase**: Phase 1: 理论与认知 (Foundations & Intuition)
-- **Focus Topic**: **训练与对齐入门** (Training & Alignment)
-- **Current Goal**: 在理解 Transformer 的基础上，打通“训练过程 + 三阶段训练”的直觉闭环
+- **Roadmap Phase**: Phase 2: 落地范式探索 (Application Paradigms)
+- **Focus Topic**: **应用层概念地图与模式库** (Application Concept Map & Patterns)
+- **Current Goal**: 用“关键概念 → 模式（Pattern）→ 最小实验 → 评测”作为主线推进（原理作为按需补课）
 
 ## ⚙️ 用户偏好 (User Preferences)
 - **Project Goal**: AI Theory + Intuition -> Application Exploration.
@@ -19,13 +19,16 @@
   - 需要中英术语对照
 
 ## ⏭️ 待办接力 (Next Action)
-- [ ] 自测巩固：完成各条目末尾的 Socratic Check（LayerNorm / 输出层 / 训练过程 / 三阶段训练）
-- [ ] 继续学习：Scaling Laws（含“算力/数据/参数”的直觉与常见误解）
-- [ ] 继续学习：推理流程（Inference pipeline：logits→采样→生成循环；以及常见解码策略）
-- [ ] 收敛应用侧待办：完成 RAG 条目 `knowledge-base/patterns/rag-core-mechanism.md`
+- [ ] 建立并维护应用主线概念地图：`knowledge-base/patterns/application-concept-map.md`
+- [ ] 完成 3 个核心 pattern 条目（每个必须链接 1 个最小实验）：
+  - [ ] RAG：`knowledge-base/patterns/rag-core-mechanism.md`
+  - [ ] Agents：`knowledge-base/patterns/agentic-workflow-basics.md`
+  - [ ] Prompt/Context：`knowledge-base/patterns/prompt-and-context-basics.md`
+- [ ] 做 1 份评测记录：`experiments/evals/`（把“变好”写成指标与对照）
+- [ ] Phase 1 按需补课（仅在应用受阻时补）：推理流程 / Scaling Laws 等
 
 ## 🧠 活跃上下文 (Active Context)
-- 用户正在从零学习 LLM 底层原理
+- 用户以“应用层概念与模式库”为主线学习（RAG/Agent/Prompt/Context/Tools/Evals）
 - 已完成概念：Token、Embedding、Self-Attention、Multi-Head、FFN、残差连接、LayerNorm、输出层/Softmax/Logits、权重矩阵/线性层
 - 已入门概念：训练过程（前向→损失→反向→更新）、三阶段训练（Pretrain→SFT→RLHF）
 - 已创建概念地图：`knowledge-base/foundations/llm-concept-map.md`
