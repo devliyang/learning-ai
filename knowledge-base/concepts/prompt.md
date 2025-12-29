@@ -45,7 +45,19 @@
   - `due_date`：string 或 null（什么时候；不确定就 null）
   - `evidence_quote`：string（必须是原文引用，用于可追溯）
 
-> 关键点：字段名固定 + 缺失值统一（用 null）+ 证据字段必填，才叫“可验收”。
+> 关键点：字段名固定 + 缺失值统一（用 null）= 可机器校验、可接入工作流。  
+> 是否需要“证据字段/引用”取决于任务风险与可追溯要求；在你还没学 RAG/引用前，可以先从“不要求引用”的任务练起。
+
+### 另一个不要求引用的示例（客服工单结构化）
+
+当目标是把“自由文本”变成“可写入系统的结构化字段”，你可以不要求引用，只要求可校验的 schema：
+
+- **Task**：从用户描述中提取工单字段
+- **Output**：JSON（字段固定、缺失用 null）
+  - `issue_summary`：string（不超过 20 字）
+  - `category`：string（从给定枚举中选：billing / bug / feature / other）
+  - `urgency`：string（low / medium / high）
+  - `user_impact`：string|null（若未提到就 null）
 
 ## 常见误区
 

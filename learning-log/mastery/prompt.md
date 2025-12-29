@@ -55,6 +55,27 @@
     1) Constraints 需要 **3 条**（目前只有 2 条）。
     2) Output Format 需要统一成“可机器校验”的 schema：字段名固定（建议英文 snake_case），缺失值统一用 `null`（不要混用 `null/不确定`），并包含证据字段（如 `evidence_quote`）。
 
+> 补充：你提出“先不给参考/引用”是合理的学习节奏。接下来我们换一个不要求引用的例子，只练“可验收约束 + schema”。
+
+## 继续追问（换例子，不要求引用）
+
+**Q6（结构化抽取，不要求引用）**：把“用户一句话报修/报错描述”转成可写入工单系统的 JSON。
+
+- **Task**：从用户描述中提取工单字段（不要编造用户没说的信息）
+- **Input**：用户的一段自然语言描述
+- **Constraints（请写 3 条，可检查）**：
+  1)
+  2)
+  3)
+- **Output Format（固定 JSON schema，缺失一律 null）**：  
+  输出是 JSON 对象，字段必须包含：
+  - `issue_summary`（string，不超过 20 字）
+  - `category`（"billing"|"bug"|"feature"|"other"）
+  - `urgency`（"low"|"medium"|"high"）
+  - `user_impact`（string|null）
+
+你只需要补齐 3 条 Constraints（每条一句话），并给一个你自己举的输入例子 + 对应 JSON 输出（可以很短）。
+
 ## 例子（我自己举的）
 
 - 
