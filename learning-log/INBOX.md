@@ -59,6 +59,7 @@
 - [ ] 补证据：RAG 的权威定义与最佳实践来源（写入 `knowledge-base/concepts/rag.md` 的 References，标注 Checked 日期）
 - [ ] 补证据：Tool/Function Calling 的权威定义与安全最佳实践来源（写入 `knowledge-base/concepts/tool-calling.md` 的 References，标注 Checked 日期）
 - [ ] 补证据：Skill/Agent 的常见定义与工程化实践来源（写入 `knowledge-base/concepts/skill.md`，标注 Checked 日期）
+- [ ] 补证据：MCP 的权威定义与规范来源（写入 `knowledge-base/concepts/mcp.md`，标注 Checked 日期）
 
 ---
 
@@ -69,4 +70,9 @@
 - **适用场景**：你开始关心“怎么用 AI 才算稳定可控”，而不是只关心某个名词定义时。
 - **边界/反例（可选）**：同一底层模型在不同载体上体验差异巨大，往往来自上下文来源与工具链不同，而不是模型本身突然变聪明。
 - **下一步（可选）**：沉淀为 `knowledge-base/patterns/interaction-surfaces.md`（待建），并在 Phase 2 概念地图里挂一条“Interaction Surface/UX”分支。
+
+### 条目：概念学习顺序信号——你认为应先 MCP/Agent 再 Skill
+- **结论一句话**：你在尝试建立“系统分层/依赖顺序”的心智模型（Tool/Skill/Agent/MCP 哪个先），这是 Phase 2 学习路线需要显式化的关键。
+- **适用场景**：当你感到某概念抽象、但你已经在问“这个概念被引入是为了解决什么旧问题、它在系统里处于哪一层”时。
+- **下一步**：补齐 `knowledge-base/concepts/agent.md` 与 `knowledge-base/concepts/mcp.md` 的最小定义与边界；并在应用概念地图中标注它们的位置（主线/旁线）。
 
