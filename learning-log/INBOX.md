@@ -52,4 +52,5 @@
 - [ ] 查找 OpenAI/Anthropic 官方文档关于 Temperature 的说明
 - [ ] 补证据：Pre-LN vs Post-LN 的训练稳定性差异（找论文/权威实现说明，写入 `knowledge-base/foundations/layer-norm.md` 参考）
 - [ ] 补证据：Weight Tying 的常见动机与效果（找论文/权威实现说明，写入 `knowledge-base/foundations/output-layer-softmax-logits.md` 参考）
+- [ ] 核验术语发音（IPA, AmE）：LLM / Prompt / Context / RAG / Agent / Skill / Tool / Function Calling（用权威词典或官方发音来源，写入 `knowledge-base/concepts/llm-glossary.md` 并标注 Checked 日期）
 
