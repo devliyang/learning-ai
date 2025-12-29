@@ -33,3 +33,7 @@
 
 - [标题](url)（Checked: YYYY-MM-DD）
 
+## 掌握证据（Mastery Evidence）
+
+- **Learner 复述与自测记录**：`learning-log/mastery/<keyword>.md`（与本文档保持双链）
+
