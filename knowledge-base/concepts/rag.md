@@ -51,3 +51,7 @@
 
 - `learning-log/mastery/rag.md`
 
+## 术语速查（Glossary）
+
+- `knowledge-base/concepts/llm-glossary.md`（含 IPA 列）
+
