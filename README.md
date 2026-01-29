@@ -20,15 +20,19 @@
 
 ## 目录结构（放什么、为什么放）
 
-- **[`roadmap/`](./roadmap/)**: 学习路线图与规划。
-- **[`learning-log/`](./learning-log/)**: 学习过程的流水账与定期复盘。
-- **[`knowledge-base/`](./knowledge-base/)**: 知识库（结构化沉淀，可复用）。
+- **`SESSION_STATE.md`**: 学习“断点”与上下文的唯一入口，用于恢复会话与保证连续性。
+- **`WORKFLOW.md`**: 学习闭环的操作规程，规定“怎么学、怎么落盘、怎么验证”。
+- **[`roadmap/`](./roadmap/)**: 学习路线图与完成标准，用于定义阶段目标与进度仪表盘。
+- **[`learning-log/`](./learning-log/)**: 过程记录与复盘，承载试错、决策与收敛轨迹。
+- **[`knowledge-base/`](./knowledge-base/)**: 可复用结论库，存放经过证据/实验支撑的结构化知识。
     - `foundations/`: 底层原理与核心直觉（Transformer / 训练范式 / Scaling 等）
     - `patterns/`: 应用落地模式（RAG / Agents / Prompting Patterns 等）
     - `concepts/`: 概念辨析（术语、边界、反例、常见误解）
     - `resources/`: 外部文章与链接（官方文档/论文/高质量博客）
-- **[`ai-intuition/`](./ai-intuition/)**: AI 辅助生成的直觉认知与心智模型。
-- **[`experiments/`](./experiments/)**: 为验证认知/探索落地而做的实验（不追求工程完美，追求可验证）。
+- **[`ai-intuition/`](./ai-intuition/)**: 直觉与心智模型库，帮助形成可迁移的理解方式。
+- **[`experiments/`](./experiments/)**: 最小实验与评测，用结果验证认知与主张。
+- **[`prompt/`](./prompt/)**: 可复用的提示词与导师指令，固化“如何对话与引导”的方法。
+- **[`sharing/`](./sharing/)**: 对外分享/对内同步材料，用于传播学习方法与复盘成果。
 
 ## 写作与产出约定（保证“可复用”）
 
